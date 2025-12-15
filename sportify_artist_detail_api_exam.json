@@ -1,0 +1,33 @@
+{
+  "external_urls": {
+    "spotify": "https://open.spotify.com/artist/3HqSLMAZ3g3d5poNaI7GOU"
+  },
+  "followers": {
+    "href": null,
+    "total": 9455236
+  },
+  "genres": ["케이팝", "K-발라드"],
+  "href": "https://api.spotify.com/v1/artists/3HqSLMAZ3g3d5poNaI7GOU?locale=ko-KR%2Cko%3Bq%3D0.9%2Cen-US%3Bq%3D0.8%2Cen%3Bq%3D0.7",
+  "id": "3HqSLMAZ3g3d5poNaI7GOU",
+  "images": [
+    {
+      "url": "https://i.scdn.co/image/ab6761610000e5eb789f38042e5ef8911fc3826b",
+      "height": 640,
+      "width": 640
+    },
+    {
+      "url": "https://i.scdn.co/image/ab67616100005174789f38042e5ef8911fc3826b",
+      "height": 320,
+      "width": 320
+    },
+    {
+      "url": "https://i.scdn.co/image/ab6761610000f178789f38042e5ef8911fc3826b",
+      "height": 160,
+      "width": 160
+    }
+  ],
+  "name": "아이유",
+  "popularity": 68,
+  "type": "artist",
+  "uri": "spotify:artist:3HqSLMAZ3g3d5poNaI7GOU"
+}

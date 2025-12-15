@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  # Vector DB uses Vectra (local file-based)
+  # No container needed
+
+  mariadb:
+    image: mariadb:latest
+    container_name: artist-calendar-mariadb
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: artist_calendar
+      MYSQL_USER: artist_user
+      MYSQL_PASSWORD: artist_password
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    networks:
+      - artist-calendar-network
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  mariadb_data:
+    driver: local
+
+networks:
+  artist-calendar-network:
+    driver: bridge

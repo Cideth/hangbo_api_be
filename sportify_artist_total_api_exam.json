@@ -1,0 +1,662 @@
+{
+  "artists": {
+    "href": "https://api.spotify.com/v1/search?offset=0&limit=20&query=%EC%A1%B0%EC%A7%80&type=artist&locale=ko-KR,ko;q%3D0.9,en-US;q%3D0.8,en;q%3D0.7",
+    "limit": 20,
+    "next": "https://api.spotify.com/v1/search?offset=20&limit=20&query=%EC%A1%B0%EC%A7%80&type=artist&locale=ko-KR,ko;q%3D0.9,en-US;q%3D0.8,en;q%3D0.7",
+    "offset": 0,
+    "previous": null,
+    "total": 37,
+    "items": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2pRZp2WxvnWWiSPcSSYkNV"
+        },
+        "followers": {
+          "href": null,
+          "total": 200359
+        },
+        "genres": ["K-발라드"],
+        "href": "https://api.spotify.com/v1/artists/2pRZp2WxvnWWiSPcSSYkNV",
+        "id": "2pRZp2WxvnWWiSPcSSYkNV",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb93c26a2642ad8f88ce9d5b37",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000517493c26a2642ad8f88ce9d5b37",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f17893c26a2642ad8f88ce9d5b37",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "죠지",
+        "popularity": 51,
+        "type": "artist",
+        "uri": "spotify:artist:2pRZp2WxvnWWiSPcSSYkNV"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3MZsBdqDrRTJihTHQrO6Dq"
+        },
+        "followers": {
+          "href": null,
+          "total": 10767108
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/3MZsBdqDrRTJihTHQrO6Dq",
+        "id": "3MZsBdqDrRTJihTHQrO6Dq",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb6e69601c22184c630a2d5e71",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051746e69601c22184c630a2d5e71",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1786e69601c22184c630a2d5e71",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "Joji",
+        "popularity": 83,
+        "type": "artist",
+        "uri": "spotify:artist:3MZsBdqDrRTJihTHQrO6Dq"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3jdODvx7rIdq0UGU7BOVR3"
+        },
+        "followers": {
+          "href": null,
+          "total": 148067
+        },
+        "genres": ["뉴에이지"],
+        "href": "https://api.spotify.com/v1/artists/3jdODvx7rIdq0UGU7BOVR3",
+        "id": "3jdODvx7rIdq0UGU7BOVR3",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb7fb8108fa071e48a5860ad56",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051747fb8108fa071e48a5860ad56",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1787fb8108fa071e48a5860ad56",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Winston",
+        "popularity": 55,
+        "type": "artist",
+        "uri": "spotify:artist:3jdODvx7rIdq0UGU7BOVR3"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/19ra5tSw0tWufvUp8GotLo"
+        },
+        "followers": {
+          "href": null,
+          "total": 5715128
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/19ra5tSw0tWufvUp8GotLo",
+        "id": "19ra5tSw0tWufvUp8GotLo",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb2113c21548ddabe305961c28",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051742113c21548ddabe305961c28",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1782113c21548ddabe305961c28",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Michael",
+        "popularity": 74,
+        "type": "artist",
+        "uri": "spotify:artist:19ra5tSw0tWufvUp8GotLo"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM"
+        },
+        "followers": {
+          "href": null,
+          "total": 3167228
+        },
+        "genres": ["크리스마스"],
+        "href": "https://api.spotify.com/v1/artists/5lpH0xAS4fVfLkACg9DAuM",
+        "id": "5lpH0xAS4fVfLkACg9DAuM",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb3c9ba61df445a09d5ab9abb5",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051743c9ba61df445a09d5ab9abb5",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1783c9ba61df445a09d5ab9abb5",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "Wham!",
+        "popularity": 75,
+        "type": "artist",
+        "uri": "spotify:artist:5lpH0xAS4fVfLkACg9DAuM"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5vngPClqofybhPERIqQMYd"
+        },
+        "followers": {
+          "href": null,
+          "total": 5198734
+        },
+        "genres": ["국가", "클래식 컨트리", "전통 컨트리", "홍키통크"],
+        "href": "https://api.spotify.com/v1/artists/5vngPClqofybhPERIqQMYd",
+        "id": "5vngPClqofybhPERIqQMYd",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb77f28b2422efbabde324291c",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000517477f28b2422efbabde324291c",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f17877f28b2422efbabde324291c",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Strait",
+        "popularity": 74,
+        "type": "artist",
+        "uri": "spotify:artist:5vngPClqofybhPERIqQMYd"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/4N8BwYTEC6XqykGvXXlmfv"
+        },
+        "followers": {
+          "href": null,
+          "total": 964239
+        },
+        "genres": ["스무스 재즈", "요트 록", "재즈 펑크(Funk)", "소울 재즈"],
+        "href": "https://api.spotify.com/v1/artists/4N8BwYTEC6XqykGvXXlmfv",
+        "id": "4N8BwYTEC6XqykGvXXlmfv",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb487b00fa17362b8eab3b16c8",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616100005174487b00fa17362b8eab3b16c8",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f178487b00fa17362b8eab3b16c8",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Benson",
+        "popularity": 67,
+        "type": "artist",
+        "uri": "spotify:artist:4N8BwYTEC6XqykGvXXlmfv"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/62RDL8JPfxKnO0S1Sf7luQ"
+        },
+        "followers": {
+          "href": null,
+          "total": 9564
+        },
+        "genres": ["뉴에이지"],
+        "href": "https://api.spotify.com/v1/artists/62RDL8JPfxKnO0S1Sf7luQ",
+        "id": "62RDL8JPfxKnO0S1Sf7luQ",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5ebbcf92d98ed84ddbd9aa6b02d",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616100005174bcf92d98ed84ddbd9aa6b02d",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f178bcf92d98ed84ddbd9aa6b02d",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "Yuhki Kuramoto",
+        "popularity": 31,
+        "type": "artist",
+        "uri": "spotify:artist:62RDL8JPfxKnO0S1Sf7luQ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7oefVAcL2YuRdata5VCUzf"
+        },
+        "followers": {
+          "href": null,
+          "total": 6677
+        },
+        "genres": ["K-발라드"],
+        "href": "https://api.spotify.com/v1/artists/7oefVAcL2YuRdata5VCUzf",
+        "id": "7oefVAcL2YuRdata5VCUzf",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b27381367c768f49ddb3f77f1db4",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e0281367c768f49ddb3f77f1db4",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000485181367c768f49ddb3f77f1db4",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "ZO ZAZZ",
+        "popularity": 34,
+        "type": "artist",
+        "uri": "spotify:artist:7oefVAcL2YuRdata5VCUzf"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7KbzPMRhUFtaSynZ4Oim5Q"
+        },
+        "followers": {
+          "href": null,
+          "total": 8788
+        },
+        "genres": ["K-발라드", "한국 록"],
+        "href": "https://api.spotify.com/v1/artists/7KbzPMRhUFtaSynZ4Oim5Q",
+        "id": "7KbzPMRhUFtaSynZ4Oim5Q",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2730c027b9b72c77be41b7f20a2",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e026ff3e1ebd4013fc93d109eb5",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048516ff3e1ebd4013fc93d109eb5",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "Cho Jang Hyuck",
+        "popularity": 33,
+        "type": "artist",
+        "uri": "spotify:artist:7KbzPMRhUFtaSynZ4Oim5Q"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7FIoB5PHdrMZVC3q2HE5MS"
+        },
+        "followers": {
+          "href": null,
+          "total": 3090767
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/7FIoB5PHdrMZVC3q2HE5MS",
+        "id": "7FIoB5PHdrMZVC3q2HE5MS",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb0d50c5a88d44de4a2dc60dc1",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051740d50c5a88d44de4a2dc60dc1",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1780d50c5a88d44de4a2dc60dc1",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Harrison",
+        "popularity": 68,
+        "type": "artist",
+        "uri": "spotify:artist:7FIoB5PHdrMZVC3q2HE5MS"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2OpqcUtj10HHvGG6h9VYC5"
+        },
+        "followers": {
+          "href": null,
+          "total": 1365852
+        },
+        "genres": ["클래식 컨트리", "아웃로 컨트리", "홍키통크", "전통 컨트리", "국가", "크리스천 컨트리"],
+        "href": "https://api.spotify.com/v1/artists/2OpqcUtj10HHvGG6h9VYC5",
+        "id": "2OpqcUtj10HHvGG6h9VYC5",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb5f79cb1d93cfa9684c1f6dc9",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab676161000051745f79cb1d93cfa9684c1f6dc9",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f1785f79cb1d93cfa9684c1f6dc9",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Jones",
+        "popularity": 62,
+        "type": "artist",
+        "uri": "spotify:artist:2OpqcUtj10HHvGG6h9VYC5"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3b8QkneNDz4JHKKKlLgYZg"
+        },
+        "followers": {
+          "href": null,
+          "total": 5600754
+        },
+        "genres": ["국가", "팝 컨트리", "어쿠스틱 컨트리"],
+        "href": "https://api.spotify.com/v1/artists/3b8QkneNDz4JHKKKlLgYZg",
+        "id": "3b8QkneNDz4JHKKKlLgYZg",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5ebaa2d9bd207a62adc3edf6631",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616100005174aa2d9bd207a62adc3edf6631",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f178aa2d9bd207a62adc3edf6631",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "Florida Georgia Line",
+        "popularity": 71,
+        "type": "artist",
+        "uri": "spotify:artist:3b8QkneNDz4JHKKKlLgYZg"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/79t1KbQSHrxJpfE89Sp7eQ"
+        },
+        "followers": {
+          "href": null,
+          "total": 22
+        },
+        "genres": ["K-발라드"],
+        "href": "https://api.spotify.com/v1/artists/79t1KbQSHrxJpfE89Sp7eQ",
+        "id": "79t1KbQSHrxJpfE89Sp7eQ",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273ff943c026a724addac721732",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02ff943c026a724addac721732",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851ff943c026a724addac721732",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "Cho Jinse",
+        "popularity": 2,
+        "type": "artist",
+        "uri": "spotify:artist:79t1KbQSHrxJpfE89Sp7eQ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1YuknfkSYTTbolRpwZBOv4"
+        },
+        "followers": {
+          "href": null,
+          "total": 341795
+        },
+        "genres": ["래그타임"],
+        "href": "https://api.spotify.com/v1/artists/1YuknfkSYTTbolRpwZBOv4",
+        "id": "1YuknfkSYTTbolRpwZBOv4",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/0031f27d5c6ee70820cb6e115b19f846d2fab31b",
+            "height": 1182,
+            "width": 907
+          },
+          {
+            "url": "https://i.scdn.co/image/009067c1ca82c5859a80ade91f17e8f6a27e0fef",
+            "height": 834,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/cd0b3de5df89eab01def9b1e854a7bbaedf26498",
+            "height": 261,
+            "width": 200
+          },
+          {
+            "url": "https://i.scdn.co/image/fe0155f10e90e9e080c6cb0af2c2a3dc8c41e2a7",
+            "height": 83,
+            "width": 64
+          }
+        ],
+        "name": "George Gershwin",
+        "popularity": 49,
+        "type": "artist",
+        "uri": "spotify:artist:1YuknfkSYTTbolRpwZBOv4"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/0KacNvdmYKkBEJewV8W83i"
+        },
+        "followers": {
+          "href": null,
+          "total": 0
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/0KacNvdmYKkBEJewV8W83i",
+        "id": "0KacNvdmYKkBEJewV8W83i",
+        "images": [],
+        "name": "조지운",
+        "popularity": 0,
+        "type": "artist",
+        "uri": "spotify:artist:0KacNvdmYKkBEJewV8W83i"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
+        },
+        "followers": {
+          "href": null,
+          "total": 4314366
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/2ysnwxxNtSgbb9t1m2Ur4j",
+        "id": "2ysnwxxNtSgbb9t1m2Ur4j",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5ebbe936a26ceb9cbbdec7df15b",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616100005174be936a26ceb9cbbdec7df15b",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f178be936a26ceb9cbbdec7df15b",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "George Ezra",
+        "popularity": 70,
+        "type": "artist",
+        "uri": "spotify:artist:2ysnwxxNtSgbb9t1m2Ur4j"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1CoZyIx7UvdxT5c8UkMzHd"
+        },
+        "followers": {
+          "href": null,
+          "total": 3668882
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/1CoZyIx7UvdxT5c8UkMzHd",
+        "id": "1CoZyIx7UvdxT5c8UkMzHd",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eba6524d02e26778b0b99a33d5",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616100005174a6524d02e26778b0b99a33d5",
+            "height": 320,
+            "width": 320
+          },
+          {
+            "url": "https://i.scdn.co/image/ab6761610000f178a6524d02e26778b0b99a33d5",
+            "height": 160,
+            "width": 160
+          }
+        ],
+        "name": "Jorja Smith",
+        "popularity": 72,
+        "type": "artist",
+        "uri": "spotify:artist:1CoZyIx7UvdxT5c8UkMzHd"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7qI2diabxhjNXLpah4QPoQ"
+        },
+        "followers": {
+          "href": null,
+          "total": 3
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/7qI2diabxhjNXLpah4QPoQ",
+        "id": "7qI2diabxhjNXLpah4QPoQ",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b27333fb5475e901746042dbb7ae",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e0233fb5475e901746042dbb7ae",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000485133fb5475e901746042dbb7ae",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "조지훈",
+        "popularity": 0,
+        "type": "artist",
+        "uri": "spotify:artist:7qI2diabxhjNXLpah4QPoQ"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/2OPSNNNj6ekKw4ifmFnj53"
+        },
+        "followers": {
+          "href": null,
+          "total": 1
+        },
+        "genres": [],
+        "href": "https://api.spotify.com/v1/artists/2OPSNNNj6ekKw4ifmFnj53",
+        "id": "2OPSNNNj6ekKw4ifmFnj53",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2738547b4c83c2835e18501bed5",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e028547b4c83c2835e18501bed5",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048518547b4c83c2835e18501bed5",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "name": "조지훈",
+        "popularity": 0,
+        "type": "artist",
+        "uri": "spotify:artist:2OPSNNNj6ekKw4ifmFnj53"
+      }
+    ]
+  }
+}
+Web API Reference | Spotify for Developers
