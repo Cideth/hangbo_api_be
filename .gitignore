@@ -42,3 +42,10 @@ lerna-debug.log*
 # Documentation (interview prep & internal docs)
 INTERVIEW_GUIDE.md
 SPOTIFY_AUTH.md
+
+# Vector DB data
+data/
+
+# Puppeteer
+.cache/
+debug_html/
